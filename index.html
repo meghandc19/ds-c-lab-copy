@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DS C Lab — Quick Copy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>DS C Lab</h1>
+      <p class="subtitle">Click a number to copy code</p>
+    </header>
+
+    <section class="grid" id="program-grid" aria-label="Programs"></section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <span class="modal-title" id="modal-title"></span>
+        <div class="modal-actions">
+          <button type="button" class="btn-small" id="modal-copy">Copy</button>
+          <button type="button" class="btn-small" id="modal-close">Close</button>
+        </div>
+      </div>
+      <pre class="code-block"><code id="modal-code"></code></pre>
+    </div>
+  </div>
+
+  <script src="programs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
