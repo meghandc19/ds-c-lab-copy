@@ -18,7 +18,7 @@
 
 body {
   position: relative;
-  background: var(--bg);
+  background: var(--bg) url("img/bg.png") center / cover no-repeat fixed;
   color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
   min-height: 100vh;
@@ -40,28 +40,13 @@ body {
   font-size: 12.5px;
   font-weight: 500;
   color: var(--text);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 .container {
   width: 100%;
   max-width: 900px;
   text-align: center;
-}
-
-.header {
-  margin-bottom: 24px;
-}
-
-.header h1 {
-  font-size: 18px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-}
-
-.subtitle {
-  margin-top: 4px;
-  font-size: 13px;
-  color: var(--muted);
 }
 
 .grid {
@@ -115,6 +100,7 @@ body {
   justify-content: center;
   gap: 3px;
   color: var(--text);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
   transition: background-color 0.12s ease, border-color 0.12s ease, transform 0.08s ease;
 }
 
@@ -183,14 +169,27 @@ body {
   padding: 0 12px;
   border-radius: 8px;
   flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
 .toast {
   margin-top: 18px;
-  min-height: 20px;
+  min-height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid transparent;
   font-size: 13px;
   color: var(--copied-text);
   font-weight: 500;
+}
+
+.toast:not(:empty) {
+  background: rgba(255, 255, 255, 0.96);
+  border-color: var(--border);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 .modal-backdrop {
