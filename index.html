@@ -7,10 +7,19 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <button type="button" class="btn-small download-btn" id="download-all" title="Download all 12 programs as a .txt file" aria-label="Download all 12 programs as a txt file">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+      <polyline points="7 10 12 15 17 10" />
+      <line x1="12" y1="15" x2="12" y2="3" />
+    </svg>
+    <span>Download All (.txt)</span>
+  </button>
+
   <main class="container">
     <header class="header">
       <h1>DS C Lab</h1>
-      <p class="subtitle">Click a number to copy code</p>
+      <p class="subtitle">Click a number or press 1–12 to copy code</p>
     </header>
 
     <section class="grid" id="program-grid" aria-label="Programs"></section>
